@@ -33,3 +33,5 @@ A collection of links, just for ..<br>
 * > > > > * http://brackets.io/" Brackets - A modern, open source code editor that understands web design.
 * > > > > * https://sqlzoo.net/wiki/SELECT_Quiz" SELECT Quiz - SQLZOO
 * > > > > * https://blog.bilka.sk/nginx-in-docker-as-non-root-user/" Nginx in Docker as non root user
+
+  * http://users.metu.edu.tr/halici/courses/courses.htm  // Lectures and Presentations
