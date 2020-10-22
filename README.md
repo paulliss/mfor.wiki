@@ -1,1 +1,1 @@
-# mfor
+# mfor wiki default page
