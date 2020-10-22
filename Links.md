@@ -19,3 +19,17 @@ A collection of links, just for ..<br>
   * https://en.wikipedia.org/wiki/FreeCodeCamp#cite_note-recruiter-18
   * https://pypi.org/project/django-cors-headers/  //  A Django App that adds Cross-Origin Resource Sharing (CORS) headers to responses. 
   * https://github.com/jackc/pgconn   //   Package pgconn is a low-level PostgreSQL database driver.
+
+
+
+ * > > > > *  https://www.blackmoreops.com/2016/10/26/disable-touchscreen-linux/" Disable touchscreen in Linux - blackMORE Ops
+* > > > > * https://www.mirantis.com/blog/multi-container-pods-and-container-communication-in-kubernetes/" Multi-container pods and container communication in Kubernetes
+* > > > > * https://www.youtube.com/watch?v=OulmwTYTauI" Kubernetes Volumes 2: Understanding Persistent Volume (PV) and Persistent Volume Claim (PVC) - YouTube
+* > > > > * https://askubuntu.com/questions/768136/how-can-i-hibernate-on-ubuntu-16-04" How can I hibernate on Ubuntu 16.04? - Ask Ubuntu
+* > > > > * https://www.youtube.com/channel/UCVjsceiYN0-5d4Ly93LjOjQ/videos" IBM - YouTube
+* > > > > * https://habr.com/ru/company/mailru/blog/328352/" 10 основных ошибок, совершаемых Django-разработчиками / Блог компании Mail.ru Group / Хабр
+* > > > > * https://github.com/phpdude/docker-django-webpack-skeleton" GitHub - phpdude/docker-django-webpack-skeleton: Django Skeleton 
+* > > > > * https://github.com/phpdude/docker-django-webpack-skeleton/tree/master/project" docker-django-webpack-skeleton/project 
+* > > > > * http://brackets.io/" Brackets - A modern, open source code editor that understands web design.
+* > > > > * https://sqlzoo.net/wiki/SELECT_Quiz" SELECT Quiz - SQLZOO
+* > > > > * https://blog.bilka.sk/nginx-in-docker-as-non-root-user/" Nginx in Docker as non root user
