@@ -41,3 +41,6 @@ https://sysdig.com/blog/kubernetes-monitoring-prometheus-operator-part3/
   * http://users.metu.edu.tr/halici/courses/courses.htm  // Lectures and Presentations
 
   * https://www.openscad.org
+
+Running KSM on linux containers
+  * https://discuss.linuxcontainers.org/t/running-ksm-on-linux-containers/1452/10
