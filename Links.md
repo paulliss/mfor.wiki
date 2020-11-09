@@ -17,6 +17,10 @@ A collection of links, just for ..<br>
   * https://github.com/dbeaver/dbeaver
   * https://github.com/freeCodeCamp/chapter
   * https://en.wikipedia.org/wiki/FreeCodeCamp#cite_note-recruiter-18
+
+TO DO
+https://www.bogotobogo.com/DevOps/Docker/Docker-Vault-Consul.php
+https://sysdig.com/blog/kubernetes-monitoring-prometheus-operator-part3/
   * https://pypi.org/project/django-cors-headers/  //  A Django App that adds Cross-Origin Resource Sharing (CORS) headers to responses. 
   * https://github.com/jackc/pgconn   //   Package pgconn is a low-level PostgreSQL database driver.
 
