@@ -53,3 +53,8 @@ https://wiki.chrisjharding.com
 
   fluentd-elasticsearch
   https://github.com/kubernetes/kubernetes/tree/master/cluster/addons/fluentd-elasticsearch/fluentd-es-image
+ 
+  set up a containerized Ceph cluster
+  https://github.com/ceph/ceph-docker/tree/master/examples/kubernetes
+
+  https://github.com/kubernetes/examples/tree/master/volumes/cephfs/
