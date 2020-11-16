@@ -50,3 +50,6 @@ https://wiki.chrisjharding.com
 
   A shell script static analysis tool
   https://github.com/koalaman/shellcheck#shellcheck---a-shell-script-static-analysis-tool
+
+  fluentd-elasticsearch
+  https://github.com/kubernetes/kubernetes/tree/master/cluster/addons/fluentd-elasticsearch/fluentd-es-image
