@@ -46,3 +46,7 @@ Running KSM on linux containers
   * https://discuss.linuxcontainers.org/t/running-ksm-on-linux-containers/1452/10
 
 https://wiki.chrisjharding.com
+
+
+  A shell script static analysis tool
+  https://github.com/koalaman/shellcheck#shellcheck---a-shell-script-static-analysis-tool
