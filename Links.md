@@ -9,6 +9,8 @@ A collection of links, just for ..<br>
   * https://www.akeyless.io/secrets-management-for-devops-best-practices/
   * https://www.bogotobogo.com/DevOps/Docker/Docker-Compose-Nginx-Reverse-Proxy-Multiple-Containers.php
 
+  * https://github.com/piotrpersona/etcd-core
+
   * https://www.peoplewhocare.org.au/who-we-help/families-moving-on-from-crisis
   * https://www.b17.ru/article/106601/ 
 
