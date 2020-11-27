@@ -60,3 +60,6 @@ https://wiki.chrisjharding.com
   https://github.com/ceph/ceph-docker/tree/master/examples/kubernetes
 
   https://github.com/kubernetes/examples/tree/master/volumes/cephfs/
+
+===== TroubleShooting routes&rules in Kube =====
+https://github.com/cloudnativelabs/kube-router/issues/425#issuecomment-495415609
